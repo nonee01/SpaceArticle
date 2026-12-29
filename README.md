@@ -1,21 +1,11 @@
 # SpaceArticle
 
+A three-page article on five things happening in space and computing at once. It covers the SPHEREx telescope, the Tiangong station, the private stations Orbital Reef and Haven-1, and Microsoft's topological qubits.
 
-This repository explores key advancements in space exploration, including **SPHEREx**, **Tiangong**, **Orbital Reef**, **Haven-1**, and **Microsoft's quantum computing innovations**. It contains articles, research, and insights into the future of space technology.
+![Two pages of the article](docs/plate.webp)
 
-![The article](docs/preview.png)
+Read [the PDF](Space%20Exploration.pdf), or build it from its source.
 
----
-
-## Contents
-- Space Exploration.pdf: A detailed document covering recent advancements in space exploration.
-- README.md: Overview of the repository.
-
----
-
-## How to Use
-1. Download the repository as a ZIP file or clone it:
-   ```bash
-   git clone https://github.com/nonee01/SpaceArticle.git
-   ```
-2. Open the Space Exploration.pdf file to explore the content.
+```bash
+pdflatex SpaceArticle.tex
+```
